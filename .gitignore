@@ -1,2 +1,4 @@
 
 /claves.py
+__pycache__/
+*.pyc
